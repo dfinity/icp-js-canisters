@@ -805,6 +805,12 @@ export type SuspendedReason =
     }
   | {
       /**
+       * The Bitcoin checker returned an error for this UTXO.
+       */
+      Unchecked: null;
+    }
+  | {
+      /**
        * The Bitcoin checker considered this UTXO to be tainted.
        */
       Quarantined: null;
