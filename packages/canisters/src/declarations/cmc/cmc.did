@@ -1,4 +1,4 @@
-// Generated from IC repo commit 83f29e0 (2026-10-30 tags: release-2026-10-30_12-16-base) 'rs/nns/cmc/cmc.did' by import-candid
+// Generated from IC repo commit 7a4b215 (2026-12-06 tags: release-2026-12-11_03-25-prefer-post-quantum) 'rs/nns/cmc/cmc.did' by import-candid
 
 type Cycles = nat;
 type BlockIndex = nat64;
