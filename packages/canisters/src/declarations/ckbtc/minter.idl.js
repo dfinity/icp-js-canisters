@@ -172,6 +172,7 @@ export const idlFactory = ({ IDL }) => {
   });
   const SuspendedReason = IDL.Variant({
     ValueTooSmall: IDL.Null,
+    Unchecked: IDL.Null,
     Quarantined: IDL.Null,
   });
   const BitcoinAddress = IDL.Variant({
